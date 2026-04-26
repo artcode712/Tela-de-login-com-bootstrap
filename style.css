@@ -1,0 +1,74 @@
+:root{
+    --cor-fundo:#000000;
+    --cor-fundo-2:#d8ac1a;
+    --cor-forms:rgba(130, 130, 130, 0.333);
+    --cor-texto: #ffffff;
+    --cor-erro: #ff4747;
+    --cor-sucesso: #94ff86;
+
+    
+}
+
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: flex-start;
+
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+main{
+    padding: 3%;
+    gap: 1%;
+
+    border-radius: 10%;
+    box-shadow: 10px 10px 15px rgba(68, 17, 78, 0.333);
+    background-color: var(--cor-fundo-2);
+}
+
+#form-login{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#form-login input{
+    padding: 5px;
+    border-radius: 5px;
+    border: solid rgb(156, 115, 31);
+}
+
+#form-login button{
+    border: solid  var(--cor-fundo);
+    border-radius: 5px;
+    background-color: rgb(182, 137, 40);
+    padding: 5px;
+
+}
+
+.toggle{
+    text-align: center;
+    margin-top: 10px;
+    cursor: pointer;
+    color: var(--cor-texto);
+
+}
+
+.erro{
+    color: var(--cor-erro);
+    font-size: 12px;
+    text-align: center;
+}
+
+.sucesso{
+    color: var(--cor-sucesso);
+    font-size: 12px;
+    text-align: center;
+}
